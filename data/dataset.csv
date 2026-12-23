@@ -1,0 +1,41 @@
+﻿text,label
+"Your bank account is suspended. Verify your password immediately.",phishing
+"Click here to confirm your banking details and avoid account closure.",phishing
+"Your account has unusual activity. Login to restore access.",phishing
+"Update your payment information immediately to prevent suspension.",phishing
+"Your package is on hold. Verify your address using this link.",phishing
+"Your email account will be disabled unless you verify your login.",phishing
+"Confirm your card number and PIN to receive your refund.",phishing
+"Your account security is at risk. Reset your password now.",phishing
+"Unusual sign in detected. Verify your identity immediately.",phishing
+"Your bank requires immediate account verification.",phishing
+"Congratulations you won a lottery prize. Pay a fee to claim it.",scam
+"Invest 5000 rupees and receive guaranteed returns every day.",scam
+"You have won a free car. Pay registration charges to receive it.",scam
+"Send money now to unlock your unexpected cash reward.",scam
+"Work from home and earn huge money without any experience.",scam
+"Pay a processing fee to receive your prize money.",scam
+"Double your investment in seven days with guaranteed profits.",scam
+"You are selected for a prize. Transfer money to claim it.",scam
+"Earn thousands daily by paying a small joining fee.",scam
+"Claim your free gift by sending your banking details.",scam
+"Get 50 percent discount on all products. Shop now.",spam
+"Limited time offer. Buy two products and get one free.",spam
+"Subscribe today to receive our weekly promotional newsletter.",spam
+"Special sale starts today. Explore our latest collection.",spam
+"Congratulations on your membership. Enjoy exclusive offers.",spam
+"Buy now and enjoy exciting discounts on selected products.",spam
+"Don't miss our weekend shopping sale.",spam
+"Register today for our promotional updates.",spam
+"Explore our new collection with exciting seasonal offers.",spam
+"Subscribe to receive product announcements and offers.",spam
+"Your project meeting is scheduled for tomorrow at ten AM.",safe
+"Please review the attached assignment before Friday.",safe
+"Thank you for attending today's team meeting.",safe
+"The office will remain closed on Sunday.",safe
+"Your appointment has been confirmed for Monday morning.",safe
+"Please bring your laptop for the project presentation.",safe
+"The class starts at nine AM in the main building.",safe
+"I will share the project report by tomorrow evening.",safe
+"Your order has been delivered successfully. Thank you.",safe
+"Let's discuss the project requirements during our next meeting.",safe
